@@ -93,8 +93,6 @@ Showcases/
     └── *_Showcase.pdf        (11 one-page overviews)
 ```
 
-File names carry no version number. When a video or PDF is updated, it keeps its name and the new version is recorded in [VERSIONS.txt](VERSIONS.txt).
-
 ## Test Galaxia on your own data
 
 **Galaxia by Smabbler** · [smabbler.com](https://smabbler.com) · hello@smabbler.com
