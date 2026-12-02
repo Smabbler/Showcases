@@ -88,7 +88,6 @@ The same coating defect hits two batches an hour apart, and the right first chec
 ```
 Showcases/
 ├── README.md
-├── VERSIONS.txt              (current version of every file + change log)
 └── showcases/
     ├── *_Full_Demo_CM.mp4    (11 full-length videos)
     └── *_Showcase.pdf        (11 one-page overviews)
